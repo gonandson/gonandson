@@ -7,9 +7,7 @@
 ---
 
 ### About
-Working with code, markets, and decentralized systems.  
-No noise. Just execution.
-
+Working with code, markets, and decentralized systems.
 ---
 
 ### Stack
